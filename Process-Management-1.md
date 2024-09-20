@@ -29,3 +29,17 @@ Script 3:
 
 [stopped_services.csv](https://github.com/user-attachments/files/17077720/stopped_services.csv)
 
+Script 4:
+
+    $chromeProcess = Get-Process -Name chrome -ErrorAction SilentlyContinue
+
+    if ($chromeProcess) {
+        Write-Host "Google Chrome is running. Stopping all instances..."
+        Stop-Process -Name chrome -Force
+        Write-Host "All instances of Google Chrome have been stopped."
+    } else {
+
+        Write-Host "Google Chrome is not running. Starting Chrome and navigating to Champlain.edu..."
+        Start-Process "chrome.exe" "https://www.champlain.edu"
+        Write-Host "Google Chrome has been started and directed to Champlain.edu."
+    }
