@@ -1,11 +1,11 @@
-Script 1:
+# Script 1:
 
     $processes = Get-Process | Where-Object { $_.ProcessName -like 'C*' }
 
     $processes | Select-Object Id, ProcessName | Format-Table -AutoSize
 ![1](https://github.com/user-attachments/assets/f1218c41-de85-4748-8469-4ec63ca1d20c)
 
-Script 2:
+# Script 2:
 
     $processes = Get-WmiObject Win32_Process | Where-Object {
 
@@ -17,7 +17,7 @@ Script 2:
 
 ![2](https://github.com/user-attachments/assets/36d43992-af09-4fa0-bebf-45c916afe6c3)
 
-Script 3:
+# Script 3:
 
     $outputFile = "C:\stopped_services.csv"
 
@@ -29,7 +29,7 @@ Script 3:
 
 [stopped_services.csv](https://github.com/user-attachments/files/17077720/stopped_services.csv)
 
-Script 4:
+# Script 4:
 
     $chromeProcess = Get-Process -Name chrome -ErrorAction SilentlyContinue
 
