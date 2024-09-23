@@ -1,5 +1,56 @@
 1.
-Get-EventLog Security -source Microsoft-Windows-Security-Auditing
+Get-EventLog -LogName Security | Where-Object { $_.InstanceId -eq 4624 -or $_.InstanceId -eq 4634 }
 
-![1](https://github.com/user-attachments/assets/0851e039-ecee-48e1-afcd-7341bf085356)
+![1](https://github.com/user-attachments/assets/c4ef27eb-d144-4046-af03-727117a0e9a8)
 
+2.
+
+    function Get-LogonLogoffEvents {
+        param (
+            [int]$Days = 14  # Input variable for the number of days (default is 14 days)
+        )
+
+        $eventsArray = @()
+        $startTime = (Get-Date).AddDays(-$Days)
+        $eventLogs = Get-EventLog -LogName Security | Where-Object { 
+            ($_.InstanceId -eq 4624 -or $_.InstanceId -eq 4634) -and $_.TimeGenerated -ge $startTime
+        }
+
+        foreach ($log in $eventLogs) {
+            $timeGenerated = $log.TimeGenerated
+            $instanceId = $log.InstanceId
+            $replacementStrings = $log.ReplacementStrings
+
+            $eventType = if ($instanceId -eq 4624) { "Logon" } else { "Logoff" }
+
+            if ($replacementStrings.Count -ge 6 -and $replacementStrings[5]) {
+                try {
+                   $userSid = $replacementStrings[5]
+                   $sidObject = New-Object System.Security.Principal.SecurityIdentifier($userSid)
+                   $userName = $sidObject.Translate([System.Security.Principal.NTAccount]).Value
+                } catch {
+                    $userName = "Unknown"
+                }
+            } else {
+                $userName = "Unknown"
+            }
+
+            $eventObject = [pscustomobject]@{
+                Time  = $timeGenerated
+                Id    = $instanceId
+                Event = $eventType
+                User  = $userName
+            }
+    
+            $eventsArray += $eventObject
+        }
+
+        return $eventsArray | Sort-Object Time
+    }
+
+    $logonLogoffEvents = Get-LogonLogoffEvents -Days 7 }
+ 
+    $logonLogoffEvents | Format-Table -AutoSize
+
+
+3.
