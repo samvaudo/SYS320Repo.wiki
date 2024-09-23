@@ -54,3 +54,33 @@ Get-EventLog -LogName Security | Where-Object { $_.InstanceId -eq 4624 -or $_.In
 
 
 3.
+
+	function Get-ComputerStartShutdownEvents {
+	    param (
+	        [int]$Days = 14  # Input variable for the number of days (default is 14 days)
+	    )
+	    $eventsArray = @()
+	
+	    $startTime = (Get-Date).AddDays(-$Days)
+	    $eventLogs = Get-EventLog -LogName System | Where-Object { 
+	        ($_.InstanceId -eq 6005 -or $_.InstanceId -eq 6006) -and $_.TimeGenerated -ge $startTime
+	    }
+
+	    foreach ($log in $eventLogs) {
+	        $timeGenerated = $log.TimeGenerated
+	        $instanceId = $log.InstanceId
+	        $eventType = if ($instanceId -eq 6005) { "Start" } else { "Shutdown" }
+	        $userName = if ($eventType -eq "Shutdown") { "System" } else { "N/A" }
+	        $eventObject = [pscustomobject]@{
+	            Time  = $timeGenerated
+	    	    Id    = $instanceId
+	     	    Event = $eventType
+	    	    User  = $userName
+	        }
+	 	$eventsArray += $eventObject
+		}
+		return $eventsArray | Sort-Object Time
+	}
+
+	$computerEvents = Get-ComputerStartShutdownEvents -Days 7
+	$computerEvents | Format-Table -AutoSize
