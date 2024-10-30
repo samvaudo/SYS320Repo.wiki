@@ -17,7 +17,7 @@ Week 5:
 
 Week 6:
 - [Week 6: Local User Management Menu](https://github.com/samvaudo/SYS320Repo/tree/main/Local%20User%20Menu) (Files)
-- [Week 7: Turn to Menu]()
+- [Week 7: Turn to Menu](https://github.com/samvaudo/SYS320Repo/wiki/Week-6:-Turn-to-Menu) (Files)
 
 Week 7:
 - [Week 7: Scheduled Email Reports]()
