@@ -26,6 +26,6 @@ Week 8:
 - Midterm. No Github Upload
 
 Week 9:
-- [Week 9 - Configure Nano]()
+- [Week 9 - Configure Nano](https://github.com/samvaudo/SYS320Repo/wiki/Week-9:-Configure-Nano)
 - [Week 9 - IP Listing]()
 - [Week 9 - IP Address]()
