@@ -9,11 +9,11 @@ Week 3:
 
 Week 4:
 - [Week 4: Windows Apache Logs](https://github.com/samvaudo/SYS320Repo/wiki/Week-4:-Windows-apache-logs)
-- [Week 4: Parsing Apache Logs]()
+- [Week 4: Parsing Apache Logs](https://github.com/samvaudo/SYS320Repo/blob/main/apache.ps1)
 
 Week 5:
-- [Week 5: HTML Elements and Web Requests]()
-- [Week 5: Scraping Champlain Classes](https://github.com/samvaudo/SYS320Repo/blob/main/apache.ps1)
+- [Week 5: HTML Elements and Web Requests](https://github.com/samvaudo/SYS320Repo/wiki/Week-5:-HTML-Elements-and-Web-Requests)
+- [Week 5: Scraping Champlain Classes]()
 
 Week 6:
 - [Week 6: Local User Management Menu]()
