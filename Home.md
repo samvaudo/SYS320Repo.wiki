@@ -20,4 +20,4 @@ Week 6:
 - [Week 7: Turn to Menu](https://github.com/samvaudo/SYS320Repo/wiki/Week-6:-Turn-to-Menu) (Files)
 
 Week 7:
-- [Week 7: Scheduled Email Reports]()
+- [Week 7: Scheduled Email Reports](https://github.com/samvaudo/SYS320Repo/wiki/Week-7:-Scheduled-Email-Reports)
