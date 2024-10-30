@@ -13,7 +13,7 @@ Week 4:
 
 Week 5:
 - [Week 5: HTML Elements and Web Requests]()
-- [Week 5: Scraping Champlain Classes]()
+- [Week 5: Scraping Champlain Classes](https://github.com/samvaudo/SYS320Repo/blob/main/apache.ps1)
 
 Week 6:
 - [Week 6: Local User Management Menu]()
