@@ -32,3 +32,4 @@ Week 9:
 
 Week 10:
 - [Week 10: Ubuntu Apache Logs](https://github.com/samvaudo/SYS320Repo/wiki/Week-10:-Ubuntu-Apache-Logs)
+- [Week 10: Listing Curl Access Records](https://github.com/samvaudo/SYS320Repo/wiki/Week-10:-Listing-Curl-Access-Records)
