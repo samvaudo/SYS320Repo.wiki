@@ -31,4 +31,4 @@ Week 9:
 - [Week 9 - IP Address](https://github.com/samvaudo/SYS320Repo/wiki/Week-9:-IP-Address)
 
 Week 10:
-- [Week 10: ](https://github.com/samvaudo/SYS320Repo/wiki/Week-10:-Listing-Curl-Access-Records)
+- [Week 10: Ubuntu Apache Logs](https://github.com/samvaudo/SYS320Repo/wiki/Week-10:-Ubuntu-Apache-Logs)
