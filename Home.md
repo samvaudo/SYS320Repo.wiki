@@ -35,4 +35,4 @@ Week 10:
 - [Week 10: Listing Curl Access Records](https://github.com/samvaudo/SYS320Repo/wiki/Week-10:-Listing-Curl-Access-Records)
 
 Week 13:
-- [Week 12: Champlain Courses and Bash](https://github.com/samvaudo/SYS320Repo/wiki/Week-13:-Champlain-Courses-and-Bash)
+- [Week 13: Champlain Courses and Bash](https://github.com/samvaudo/SYS320Repo/wiki/Week-13:-Champlain-Courses-and-Bash)
