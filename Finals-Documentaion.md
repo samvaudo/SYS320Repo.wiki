@@ -18,3 +18,5 @@ Proof of Code
 Code Submit [Here](https://github.com/samvaudo/SYS320Repo/blob/main/final/finalC3.bash)
 
 Proof of Code
+
+![image](https://github.com/user-attachments/assets/c3dddf9b-ac07-4f9e-a093-b132c3f8f0dd)
