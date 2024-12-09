@@ -39,4 +39,4 @@ Week 13:
 - [Week 13: Reading Tables](https://github.com/samvaudo/SYS320Repo/wiki/Week-13:-Reading-Tables)
 
 Final:
-- Final Documentation Here
+- [Finals Documentaion](https://github.com/samvaudo/SYS320Repo/wiki/Finals-Documentaion)
