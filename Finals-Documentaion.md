@@ -7,10 +7,14 @@ Proof of Code
 
 # Challenge 2
 
-Code Submit Here
+Code Submit [Here](https://github.com/samvaudo/SYS320Repo/blob/main/final/finalC2.bash)
 
 Proof of Code
 
 ![image](https://github.com/user-attachments/assets/b9d277df-818c-42b1-80d4-37c46df110f2)
 
 # Challenge 3
+
+Code Submit [Here](https://github.com/samvaudo/SYS320Repo/blob/main/final/finalC3.bash)
+
+Proof of Code
