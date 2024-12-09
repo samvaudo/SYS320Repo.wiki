@@ -1,5 +1,10 @@
 # Challenge 1
+Code Submit [Here](https://github.com/samvaudo/SYS320Repo/blob/main/final/finalC1.bash)
+
+![image](https://github.com/user-attachments/assets/5e1592ea-f110-448c-8a57-c72a7e6488ae)
 
 # Challenge 2
+
+
 
 # Challenge 3
