@@ -40,7 +40,6 @@ Week 13:
 
 Week 14:
 - Emailing Failed Login Incidents
-- Emailing Access to Sensitive File
-
+- [Week 14: Emailing Access to Sensitive File](https://github.com/samvaudo/SYS320Repo/wiki/Week-14:-Emailing-Access-to-Sensitive-File)
 Final:
 - [Finals Documentaion](https://github.com/samvaudo/SYS320Repo/wiki/Finals-Documentaion)
